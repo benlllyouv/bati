@@ -1,0 +1,6 @@
+[build]
+  publish = "/"
+  command = ""
+
+# If you later use a build step (React/Vite/etc), set `publish` to the build dir (e.g. "build" or "dist")
+# and set `command = "npm run build"`
